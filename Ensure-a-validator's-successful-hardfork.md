@@ -2,15 +2,19 @@
 This code displays the slashing status of each validator. It is used to check whether a validator has correctly upgraded their node during a hardfork.
 
 # Getting Started
-```
+```sh
 // init project
 yarn init
+
 // install dependencies
 yarn add ethers@v5.7
+
 // create tsconfig.json
 tsc --init
+
 // compile ts to js
 tsc printSlashedValidators.ts
+
 // run js
 node printSlashedValidators.js
 ```
